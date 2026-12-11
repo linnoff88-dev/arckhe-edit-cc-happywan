@@ -1,4 +1,4 @@
-:root { color-scheme: dark; font-family: system-ui,sans-serif; background:#0c0c10; color:#f4f4f6; accent-color:#e2a23b }
+:root { color-scheme: dark; font-family: system-ui,sans-serif; background:#0c0c10; color:#f4f4f6; accent-color:#6C67BD }
 body { margin:0 }
 main { width:min(1120px, 92vw); margin:0 auto; padding:32px 0 64px }
 nav,.bar,.actions { display:flex; gap:16px; flex-wrap:wrap }
@@ -10,7 +10,7 @@ p { color:#c2c2ca }
 .grid section { min-width:0; border:1px solid #363640; border-radius:16px; background:#181820; padding:16px; }
 .player { position:relative; background:#050507; border-radius:10px; overflow:hidden }
 video { width:100%; display:block; aspect-ratio:16/9; }
-#grafico { position:absolute; top:10%; left:6%; max-width:86%; box-sizing:border-box; border-left:4px solid #e2a23b; padding:.6em .8em; color:white; background:#181820; box-shadow:0 8px 30px #0007; font-size:clamp(.8rem,2vw,1.35rem); font-weight:750; pointer-events:none }
+#grafico { position:absolute; top:10%; left:6%; max-width:86%; box-sizing:border-box; border-left:4px solid #6C67BD; padding:.6em .8em; color:white; background:#181820; box-shadow:0 8px 30px #0007; font-size:clamp(.8rem,2vw,1.35rem); font-weight:750; pointer-events:none }
 .bar { justify-content:space-between; padding-top:16px }
 #cortes label { display:flex; gap:8px; margin:14px 0; line-height:1.45 }
 .files { display:grid; gap:12px; margin:24px 0 20px }

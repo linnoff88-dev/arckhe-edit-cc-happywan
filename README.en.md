@@ -1,6 +1,6 @@
 # Claude Code + HappyWan
 
-[![Claude Code + HappyWan](guia/assets/banner-en.jpg)](https://inematds.github.io/edit-cc-happywan/guia/en/)
+[![Claude Code + HappyWan](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-edit-cc-happywan/guia/en/)
 
 **[Português](README.md) · [English](README.en.md) · [Español](README.es.md)**
 
@@ -14,8 +14,8 @@
 
 The workbench shows the preview and keeps your decisions. The final edit still happens in your video editor.
 
-- [Open the guide](https://inematds.github.io/edit-cc-happywan/guia/en/)
-- [Try the workbench](https://inematds.github.io/edit-cc-happywan/bancada/) (interface in Portuguese)
+- [Open the guide](https://linnoff88-dev.github.io/arckhe-edit-cc-happywan/guia/en/)
+- [Try the workbench](https://linnoff88-dev.github.io/arckhe-edit-cc-happywan/bancada/) (interface in Portuguese)
 - [Implementation playbook](PLAYBOOK.en.md) and [prompts](PROMPTS.md)
 
 ## Learning path
@@ -30,7 +30,7 @@ The workbench shows the preview and keeps your decisions. The final edit still h
 Clone this repository and start a static server with Python 3 from the repository root.
 
 ```sh
-git clone https://github.com/inematds/edit-cc-happywan.git
+git clone https://github.com/linnoff88-dev/arckhe-edit-cc-happywan.git
 cd edit-cc-happywan
 python3 -m http.server 8000 --bind 127.0.0.1
 ```

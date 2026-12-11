@@ -22,7 +22,7 @@ for lang in ("pt", "en", "es"):
     ink = ImageDraw.Draw(hero)
     ink.text((62, 292), title, font=font(69), fill="#ffffff")
     ink.text((62, 374), "HAPPYWAN", font=font(91), fill="#fed48a")
-    ink.text((65, 505), "CLAUDE CODE  /  INEMA.CLUB", font=font(27), fill="#dae4f2")
+    ink.text((65, 505), "CLAUDE CODE  /  ARCKHÉ AI", font=font(27), fill="#dae4f2")
     hero.save(ASSETS / f"banner{suffix}.jpg", quality=92, optimize=True)
 
     strip = Image.new("RGB", (1400, 560), "#0e1019")
@@ -37,5 +37,5 @@ for lang in ("pt", "en", "es"):
         ink.rounded_rectangle((x, 155, x + 195, 309), radius=6, outline="#65718f", width=2)
         ink.ellipse((x + 91, 326, x + 104, 339), fill="#ffda94")
         ink.text((x + 98, 377), word, anchor="mt", font=font(28), fill="#ffffff")
-    ink.text((62, 484), "INEMA.CLUB", font=font(32), fill="#f8c874")
+    ink.text((62, 484), "ARCKHÉ AI", font=font(32), fill="#f8c874")
     strip.save(ASSETS / f"banner-grade{suffix}.jpg", quality=91, optimize=True)
